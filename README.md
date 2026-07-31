@@ -46,7 +46,7 @@ While building this project, I learned:
 
 1. Clone this repository.
 2. Open the project folder.
-3. Open `index.html` in your web browser.
+3. Open `#` in your web browser.
 4. Click the **Increment** and **Decrement** buttons to interact with the counter.
 
 ## 🎯 Future Improvements
